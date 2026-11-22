@@ -148,5 +148,17 @@
     "role": "BizMktgDir",
     "slug": "baitai",
     "date": "2026-10-21"
+  },
+  {
+    "company": "CooperVision",
+    "role": "CustMktgMgr",
+    "slug": "coopervision",
+    "date": "2026-11-21"
+  },
+  {
+    "company": "BauschLomb",
+    "role": "VCProdMgr",
+    "slug": "bauschlomb",
+    "date": "2026-11-21"
   }
 ]
